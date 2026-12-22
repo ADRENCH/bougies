@@ -1,0 +1,1 @@
+{"name": "Invente ta bougie", "short_name": "Bougies", "start_url": "./", "display": "standalone", "background_color": "#231b24", "theme_color": "#e4e7dd", "icons": [{"src": "img/icone.png", "sizes": "192x192", "type": "image/png"}]}
