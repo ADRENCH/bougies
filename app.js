@@ -160,7 +160,7 @@ function show(anim){
   $('nom').value=st.nom;$('nom').readOnly=!!st.m;info();
 }
 const cire=()=>st.m?mod(st.m).cire:Math.max(5,Math.round(F.build(eff.g,96,40).vol*.9/5000)*5);
-function info(){const h=st.m?mod(st.m).dims[2]:st.g.h;$('inf').textContent=(h/10).toLocaleString('fr',{maximumFractionDigits:1})+' cm, '+cire()+' g de cire';$('add').textContent='Ajouter à ma liste';}
+function info(){const h=st.m?mod(st.m).dims[2]:st.g.h;$('inf').textContent=(h/10).toLocaleString('fr',{maximumFractionDigits:1})+' cm, '+cire()+' g';$('add').textContent='Ajouter à ma liste';}
 const PCT=v=>Math.round(v)+' %',CM=v=>(v/10).toLocaleString('fr',{minimumFractionDigits:1})+' cm';
 const SL={h:['Hauteur',CM],d:['Largeur',CM],b:['Silhouette',v=>v<-4?'fine':v>4?'ronde':'droite'],t:['Haut',v=>v<-4?'étroit':v>4?'large':'égal'],c:['Sommet',v=>v<12?'plat':v>70?'dôme':'arrondi'],
   n:['Nombre',v=>Math.round(v)],p:['Profondeur',PCT],r:['Torsion',v=>Math.round(v*3.6)+'°'],z:['Zigzag',PCT],v:['Anneaux',v=>Math.round(v)||'aucun'],w:['Relief',PCT]};
